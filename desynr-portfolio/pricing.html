@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pricing | Desynr Agency</title>
+    <meta name="description"
+        content="Transparent pricing for Desynr's design services. Starter, Pro Brand, and Enterprise packages.">
+
+    <!-- Google Fonts: Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .pricing-card {
+            padding: 3rem;
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            text-align: center;
+            transition: transform 0.3s;
+        }
+
+        .pricing-card:hover {
+            transform: translateY(-10px);
+            background: rgba(255, 255, 255, 0.05);
+        }
+
+        .pricing-card.featured {
+            border-color: var(--primary);
+            background: rgba(255, 92, 0, 0.05);
+        }
+
+        .price {
+            font-size: 3rem;
+            font-weight: 900;
+            margin: 1.5rem 0;
+            color: white;
+        }
+
+        .price span {
+            font-size: 1rem;
+            color: var(--text-muted);
+        }
+
+        .features-list {
+            list-style: none;
+            text-align: left;
+            margin: 2rem 0;
+        }
+
+        .features-list li {
+            margin-bottom: 0.8rem;
+            color: var(--text-muted);
+        }
+
+        .features-list li i {
+            color: var(--primary);
+            margin-right: 0.5rem;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="preloader-logo">desynr<span class="dot">.</span></div>
+        <div class="preloader-progress-container">
+            <div class="preloader-progress"></div>
+        </div>
+        <div class="preloader-tagline">Crafting Digital Legacies</div>
+    </div>
+
+    <div class="cursor-glow"></div>
+    <div class="noise-overlay"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar glass-panel">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">desynr<span class="dot">.</span></a>
+            <div class="nav-links">
+                <a href="work.html" class="nav-link">Work</a>
+                <a href="services.html" class="nav-link">Services</a>
+                <a href="pricing.html" class="nav-link active">Pricing</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="faq.html" class="nav-link">FAQ</a>
+                <a href="contact.html" class="btn btn-primary small">Let's Talk</a>
+            </div>
+            <div class="mobile-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <section class="section pricing-page" style="padding-top: 150px;">
+        <div class="container">
+            <div class="section-header">
+                <h1 class="section-title">Transparent Pricing</h1>
+                <p class="section-desc">Invest in design that pays dividends.</p>
+            </div>
+
+            <div class="pricing-grid">
+                <!-- Starter -->
+                <div class="pricing-card">
+                    <h3>Starter</h3>
+                    <div class="price">$2,500</div>
+                    <p class="text-muted">Perfect for small businesses getting started.</p>
+                    <ul class="features-list">
+                        <li><i class="fas fa-check"></i> Logo Design</li>
+                        <li><i class="fas fa-check"></i> Basic Brand Guidelines</li>
+                        <li><i class="fas fa-check"></i> Business Card Design</li>
+                        <li><i class="fas fa-check"></i> 2 Revision Rounds</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-secondary">Get Started</a>
+                </div>
+
+                <!-- Pro -->
+                <div class="pricing-card featured">
+                    <h3>Pro Brand</h3>
+                    <div class="price">$5,000</div>
+                    <p class="text-muted">Complete identity system for growth.</p>
+                    <ul class="features-list">
+                        <li><i class="fas fa-check"></i> Everything in Starter</li>
+                        <li><i class="fas fa-check"></i> Full Brand Strategy</li>
+                        <li><i class="fas fa-check"></i> Social Media Kit</li>
+                        <li><i class="fas fa-check"></i> Website Landing Page</li>
+                        <li><i class="fas fa-check"></i> Unlimited Revisions</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-primary">Get Started</a>
+                </div>
+
+                <!-- Custom -->
+                <div class="pricing-card">
+                    <h3>Enterprise</h3>
+                    <div class="price">Custom</div>
+                    <p class="text-muted">For large-scale applications and campaigns.</p>
+                    <ul class="features-list">
+                        <li><i class="fas fa-check"></i> Comprehensive Web Platform</li>
+                        <li><i class="fas fa-check"></i> Motion Graphics & Video</li>
+                        <li><i class="fas fa-check"></i> Ongoing Support</li>
+                        <li><i class="fas fa-check"></i> Dedicated Account Manager</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-secondary">Contact Us</a>
+                </div>
+            </div>
+
+            <!-- FAQ Link -->
+            <div style="text-align: center; margin-top: 4rem;">
+                <p class="text-muted" style="margin-bottom: 1rem;">Have questions about our pricing?</p>
+                <a href="faq.html" class="btn-link"><i class="fas fa-question-circle"
+                        style="margin-right: 0.5rem;"></i>View FAQ</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-links" style="margin-bottom: 2rem;">
+                <a href="about.html">About</a>
+                <a href="services.html">Services</a>
+                <a href="pricing.html">Pricing</a>
+                <a href="terms.html">Terms</a>
+                <a href="faq.html">FAQ</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <p>&copy; 2026 Desynr Agency. All rights reserved.</p>
+            <p class="designed-by">Crafted with <i class="fas fa-bolt text-primary"></i> by Desynr</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
